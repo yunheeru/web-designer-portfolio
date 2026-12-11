@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f3f6f4" />
+    <meta name="description" content="A considered stainless steel bottle for mornings on the trail and everywhere after." />
+    <title>Ridge Bottle — Made for the miles between</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <svg class="svg-library" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="mountain-mark" viewBox="0 0 28 20">
+        <path d="m2 17 8-12 5 7 3-4 8 9H2Z" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.7" />
+        <path d="m8 8 2 2 2-1M17 11l1 1 1-1" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.2" />
+      </symbol>
+    </svg>
+
+    <header class="site-header">
+      <a class="brand" href="#hero" aria-label="Ridgeline home"><svg><use href="#mountain-mark" /></svg><span>RIDGELINE</span></a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#showcase">The flask</a>
+        <a href="#craft">Details</a>
+        <button class="icon-button theme-toggle" type="button" aria-label="Switch to dark theme" title="Toggle color theme"><span class="theme-glyph" aria-hidden="true">☾</span></button>
+        <button class="icon-button cart-toggle" type="button" aria-label="Open shopping bag" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 13H4L5 8Z" /><path d="M9 9V6a3 3 0 0 1 6 0v3" /></svg><span class="cart-count" aria-live="polite">0</span></button>
+      </nav>
+      <aside class="cart-popover" aria-label="Shopping bag" hidden>
+        <div class="cart-popover-heading"><strong>Your bag</strong><button class="cart-close" type="button" aria-label="Close shopping bag">×</button></div>
+        <p class="cart-empty">Your next trail companion goes here.</p>
+        <div class="cart-item" hidden><span class="cart-item-name"></span><strong class="cart-item-price"></strong></div>
+        <a class="cart-checkout" href="#order">Explore the bottle</a>
+      </aside>
+    </header>
+
+    <main>
+      <section class="hero" id="hero">
+        <div class="contour-map" aria-hidden="true"></div>
+        <div class="hero-copy">
+          <p class="overline"><span class="live-dot"></span> MADE FOR THE MILES BETWEEN</p>
+          <h1>Take the<br />long <span>way.</span></h1>
+          <p class="hero-description">A dependable steel bottle for early starts, far horizons, and the everyday routes that lead somewhere good.</p>
+          <div class="hero-actions"><a class="button button-dark" href="#order">Find your bottle <span>↗</span></a><a class="text-link" href="#showcase">Take a closer look <span>↓</span></a></div>
+        </div>
+        <div class="hero-product" aria-label="Ridgeline bottle in selected finish">
+          <span class="hero-orbit hero-orbit-one"></span><span class="hero-orbit hero-orbit-two"></span>
+          <img class="bottle-photo finish-sage" src="https://images.unsplash.com/photo-1794321651166-19bfcf89400f?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D?auto=format&amp;fit=crop&amp;w=2400&amp;q=85" alt="Moss green insulated bottle" />
+          <span class="hero-product-note">900 ML <i>·</i> DOUBLE-WALL STEEL</span>
+          <div class="finish-picker" role="group" aria-label="Choose a bottle finish">
+            <button type="button" class="finish-choice is-selected" data-finish="sage" aria-pressed="true"><i></i>Moss</button>
+            <button type="button" class="finish-choice" data-finish="black" aria-pressed="false"><i></i>Charcoal</button>
+            <button type="button" class="finish-choice" data-finish="silver" aria-pressed="false"><i></i>Glacier</button>
+          </div>
+        </div>
+        <span class="hero-coordinate">FIELD NOTES / 01</span>
+      </section>
+
+      <section class="showcase" id="showcase" aria-label="Bottle in its element">
+        <div class="showcase-viewport">
+          <div class="showcase-frames">
+            <figure class="showcase-frame is-current" data-title="Moss Trail Finish" data-subtitle="Powder-coated steel for days outside" aria-hidden="false"><img class="scene-art" src="https://images.unsplash.com/photo-1574376407492-c3cf78231def?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D?auto=format&amp;fit=crop&amp;w=2400&amp;q=85" alt="A steel thermos resting on a blanket among autumn leaves" /></figure>
+            <figure class="showcase-frame" data-title="River Break" data-subtitle="A cool pause beside the water" aria-hidden="true"><img class="scene-art" src="https://images.unsplash.com/photo-1522448746354-da4936934201?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D?auto=format&amp;fit=crop&amp;w=2400&amp;q=85" alt="Water bottles on grass by a river" /></figure>
+            <figure class="showcase-frame" data-title="High Country" data-subtitle="A steady companion on the long trail" aria-hidden="true"><img class="scene-art" src="https://images.unsplash.com/photo-1510194638421-92f54ce46444?q=80&w=1235&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D?auto=format&amp;fit=crop&amp;w=2400&amp;q=85" alt="A water bottle and backpack on a rocky overlook" /></figure>
+            <figure class="showcase-frame" data-title="Cold Morning" data-subtitle="Ready before the first track" aria-hidden="true"><img class="scene-art" src="https://plus.unsplash.com/premium_photo-1683120730432-b5ea74bd9047?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D?auto=format&amp;fit=crop&amp;w=2400&amp;q=85" alt="A water bottle beside a snow-covered tree" /></figure>
+          </div>
+          <div class="showcase-shade"></div>
+          <div class="showcase-caption" aria-live="polite" aria-atomic="true"><h2 class="caption-title">Moss Trail Finish</h2><p class="caption-sub">Powder-coated steel for days outside</p></div>
+          <div class="showcase-controls" role="tablist" aria-label="Showcase angles">
+            <button type="button" role="tab" class="scene-dot is-active" aria-label="Angle 1" aria-selected="true"><span></span></button>
+            <button type="button" role="tab" class="scene-dot" aria-label="Angle 2" aria-selected="false"><span></span></button>
+            <button type="button" role="tab" class="scene-dot" aria-label="Angle 3" aria-selected="false"><span></span></button>
+            <button type="button" role="tab" class="scene-dot" aria-label="Angle 4" aria-selected="false"><span></span></button>
+          </div>
+        </div>
+      </section>
+
+      <section class="thermal-section" aria-labelledby="thermal-title">
+        <div class="thermal-content">
+          <div class="thermal-visual">
+            <div class="thermal-image thermal-image--warm"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&amp;fit=crop&amp;w=1400&amp;q=85" alt="Warm light over a mountain valley" /><span class="thermal-stamp">12 HOUR<br />WARMTH</span></div>
+            <div class="thermal-image thermal-image--cold"><img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&amp;fit=crop&amp;w=1400&amp;q=85" alt="Snowy mountain peaks in crisp morning air" /><span class="thermal-stamp">24 HOUR<br />CHILL</span></div>
+            <input class="thermal-slider" type="range" min="0" max="100" value="50" aria-label="Compare cold and warm insulation" />
+            <span class="thermal-divider" aria-hidden="true"><span><svg viewBox="0 0 24 24"><path d="M4 8h16m-4-4 4 4-4 4M20 16H4m4-4-4 4 4 4" /></svg></span></span>
+            <div class="thermal-label thermal-label--left">COLD <span>4°C</span></div><div class="thermal-label thermal-label--right">WARM <span>72°C</span></div>
+          </div>
+          <div class="thermal-copy">
+            <h2 id="thermal-title">Good things<br />stay with you.</h2>
+            <p>A double-wall vacuum seal keeps your water crisp and your coffee cozy, while the outside stays easy to hold, all day long.</p>
+            <div class="thermal-tabs" role="tablist" aria-label="Insulation performance">
+              <button type="button" role="tab" class="thermal-tab" aria-selected="false" data-value="cold">24h cool</button>
+              <button type="button" role="tab" class="thermal-tab" aria-selected="false" data-value="warm">12h warm</button>
+            </div>
+            <div class="thermal-stats"><div><strong>24<span>h</span></strong><small>Cold stays crisp</small></div><div><strong>12<span>h</span></strong><small>Warm stays welcome</small></div></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="craft-section" id="craft" aria-labelledby="craft-title">
+        <div class="craft-content">
+          <div class="section-topline"><p class="overline">THOUGHT THROUGH, DOWN TO THE THREAD</p><span>01 — 03</span></div>
+          <h2 id="craft-title">Built for the<br class="mobile-break" /> long way round.</h2>
+          <div class="craft-grid">
+            <article class="craft-card craft-card--lid"><div class="craft-art"><img src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="A close view of a reusable steel bottle" /></div><div class="craft-card-copy"><div><h3>Twist. Sip. Go.</h3><p>A sure-grip cap with a loop for the road.</p></div><span>01</span></div></article>
+            <article class="craft-card craft-card--coat"><div class="craft-art"><img src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Evergreen trees on a quiet forest trail" /></div><div class="craft-card-copy"><div><h3>Trail-ready finish</h3><p>A soft matte feel, even with wet hands.</p></div><span>02</span></div></article>
+            <article class="craft-card craft-card--spec"><div class="craft-art"><img src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Ridge Bottle capacity and steel construction" /></div><div class="craft-card-copy"><div><h3>Room for the day</h3><p>900 ml capacity. 490 g, empty.</p></div><span>18/8 steel</span></div></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="order-section" id="order" aria-labelledby="order-title">
+        <div class="order-layout">
+          <div class="order-preview"><span class="preview-kicker">YOUR NEXT OUT-OF-OFFICE</span><img class="bottle-photo finish-sage order-bottle" src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&amp;fit=crop&amp;w=1100&amp;q=85" alt="Moss finish Ridge Bottle" /><span class="preview-capacity">900 ML <i>·</i> RIDGELINE SERIES</span></div>
+          <div class="order-details">
+            <p class="overline">PACK LIGHT. GO FAR.</p>
+            <h2 id="order-title">The Ridge Bottle</h2>
+            <p class="order-price">$46</p>
+            <fieldset class="option-group">
+              <legend>Finish <span class="selected-finish-label">Moss</span></legend>
+              <div class="option-row" role="group" aria-label="Choose a finish">
+                <button type="button" class="option-pill finish-option is-selected" data-finish="sage" aria-pressed="true"><i></i>Moss</button>
+                <button type="button" class="option-pill finish-option" data-finish="black" aria-pressed="false"><i></i>Charcoal</button>
+                <button type="button" class="option-pill finish-option" data-finish="silver" aria-pressed="false"><i></i>Glacier</button>
+              </div>
+            </fieldset>
+            <fieldset class="option-group">
+              <legend>Capacity</legend>
+              <div class="option-row size-row" role="group" aria-label="Choose a capacity">
+                <button type="button" class="option-pill size-option" data-size="600" data-price="38" aria-pressed="false">600 ml</button>
+                <button type="button" class="option-pill size-option is-selected" data-size="900" data-price="46" aria-pressed="true">900 ml</button>
+                <button type="button" class="option-pill size-option" data-size="1200" data-price="54" aria-pressed="false">1.2 L</button>
+              </div>
+            </fieldset>
+            <dl class="order-specs"><div><dt>Insulation</dt><dd>24h cool · 12h warm</dd></div><div><dt>Material</dt><dd>18/8 recycled stainless</dd></div><div><dt>Guarantee</dt><dd>Built for the long haul</dd></div></dl>
+            <button class="button button-dark add-to-bag" type="button"><span>Add to bag</span><span class="add-price">$46</span></button>
+            <p class="order-note">Free shipping on orders over $60</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer"><a class="brand" href="#hero"><svg><use href="#mountain-mark" /></svg><span>RIDGELINE</span></a><span>MADE FOR THE MILES BETWEEN</span><span>© 2026 RIDGELINE GOODS</span></footer>
+    <div class="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
